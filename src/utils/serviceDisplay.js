@@ -33,6 +33,7 @@ const IMAGENES = {
   "V. Hawaiano (3D)": "/pestañas/3d.jpeg",
   "V. Hollywood (4D)": "/pestañas/4d.jpeg",
   "Efecto rímel": "/pestañas/rimel.jpeg",
+  "Efecto rímel TECH": "/pestañas/rimeltech.jpeg",
   "Capping mega 6D": "/pestañas/6d.jpeg",
   "Volumen mega 6D": "/pestañas/mega6d.jpeg",
   Clasicas: "/pestañas/clasicas.jpeg",

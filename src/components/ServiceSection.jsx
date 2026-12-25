@@ -139,6 +139,8 @@ const ServiceSection = ({ title, services, isOpen, onToggle }) => {
                 imageUrl = "/pestañas/sprieLashes.jpeg";
               } else if (service.name === "V. Hawaiano (3D)") {
                 imageUrl = "/pestañas/3d.jpeg";
+              } else if (service.name === "Efecto rímel TECH") {
+                imageUrl = "/pestañas/rimeltech.jpeg";
               } else if (service.name === "V. Hollywood (4D)") {
                 imageUrl = "/pestañas/4d.jpeg";
               } else if (service.name === "Efecto rímel") {
