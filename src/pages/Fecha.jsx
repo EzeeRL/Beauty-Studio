@@ -44,7 +44,9 @@ const Fecha = () => {
   useEffect(() => {
     const fetchAppointments = async () => {
       try {
-        const res = await axios.get("https://eve-back.vercel.app/appointments");
+        const res = await axios.get(
+          `https://eve-back.vercel.app/appointments/expert/${expertId}`
+        );
         const allAppointments = res.data.appointments;
 
         const turnosDelExperto = allAppointments.filter(
